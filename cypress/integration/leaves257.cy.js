@@ -1,0 +1,47 @@
+/// <reference types="cypress" />
+it('Leaves Module Test,', ()=> {
+    
+        cy.visit('https://dev.otplx.com/')
+        cy.get('#email').type("ashwini.kolipaka@oplandtech.com")
+        cy.get('#password').type("Abcd1234*")
+        cy.get('.MuiButtonBase-root').click()
+        cy.get('.submenu > :nth-child(2)').click()
+        cy.get(':nth-child(4) > .tablabel').click()
+       // cy.get('.mainwrapinner > :nth-child(2) > :nth-child(4)').click()
+      //cy.get('.submenu > :nth-child(2)').click()
+       //cy.get('[data-cy="my-fourth-tab"]').click()
+       //cy.get('[data-cy="my-fourth-tab"]', { timeout: 10000 }).click(); // Waits up to 10 seconds
+
+       cy.get('.css-y1hylp > .MuiButton-root').click()
+       cy.get('#mui-component-select-leave_type').click()
+       cy.get('[data-value="Casual Leave"]').click()
+       cy.get('#mui-component-select-day_type').click()
+       cy.get('[data-value="Full Day"]').click()
+       //cy.get('[data-value="Half Day"]').click()
+       cy.get(':nth-child(3) > .customformfield-date > .MuiFormControl-root > .MuiInputBase-root').type("11/06/2025")
+       //cy.get('[data-timestamp="1762367400000"]').click()
+       cy.get(':nth-child(4) > .customformfield-date > .MuiFormControl-root > .MuiInputBase-root').type("11/06/2025")
+       cy.get('[style="grid-column: 1 / -1;"] > .MuiFormControl-root > .MuiInputBase-root').type("test")
+       //cy.get('.drawer-footer-inner > :nth-child(2) > .MuiButtonBase-root').click()
+       cy.get('.drawer-footer-inner > :nth-child(1) > .MuiButtonBase-root').click()
+       cy.get('[aria-label="Leaves Summary"] > img').click()
+       cy.get('.MuiButtonBase-root > [data-testid="CloseIcon"]').click()
+       cy.get('.css-y1hylp > .MuiIconButton-sizeMedium').click()
+       cy.get('.MuiBox-root > :nth-child(1) > .MuiInputBase-root').type("11/06/2025")
+       cy.get('.css-1dyzcje > .MuiBox-root > :nth-child(2) > .MuiInputBase-root').type("11/05/2025")
+       cy.get('.css-1mq3y3r > .MuiButton-contained').click()
+       cy.get('.css-y1hylp > .MuiButton-root').click()
+       cy.get('.drawer-footer-inner > :nth-child(1) > .MuiButtonBase-root').click()
+       cy.get('.css-y1hylp > .MuiInputBase-root > .MuiSelect-select').click()
+        cy.get('[data-value="August 2025"]').click()
+        cy.get('.css-d1jjfi > :nth-child(3) > .MuiBox-root > :nth-child(1)').click()
+        cy.get('.css-d1jjfi > :nth-child(3) > .MuiBox-root > :nth-child(2)').click()
+        cy.get('.MuiButtonBase-root > [data-testid="MoreVertIcon"]').click()
+        cy.get('.MuiList-root > .MuiButtonBase-root').click()
+        cy.get('.css-1nniem8 > .MuiPaper-elevation16 > .css-1d7huey > .drawertitle > .MuiBox-root > .modalclose > [data-testid="CloseIcon"] > path').click()
+        cy.get('.css-d1jjfi > :nth-child(3) > .MuiBox-root > :nth-child(3)').click()
+        cy.get('.profile-menu').click()
+        cy.get('.MuiList-root > :nth-child(4)').click()
+        
+
+});
